@@ -33,3 +33,7 @@ desktop.ini
 # Misc
 *.log
 .env
+
+# Telegram bridge secrets/state
+telegram/config.json
+telegram/state.json

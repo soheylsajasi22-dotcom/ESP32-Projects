@@ -1,0 +1,11 @@
+{
+  "bot_token": "PUT_YOUR_TELEGRAM_BOT_TOKEN_HERE",
+  "opencode_base_url": "http://127.0.0.1:28894",
+  "opencode_password": "G1V3FJtBbsYfZzx1zOuulpeApqVsqf-YkEvsUOXxYN0",
+  "opencode_user": "opencode",
+  "agent": "personal-assistant",
+  "cwd": "C:\\Users\\PC\\OneDrive\\Documents\\GitHub\\ESP32-Projects",
+  "allowed_chat_ids": [],
+  "default_chat_id": null,
+  "poll_timeout": 30
+}
