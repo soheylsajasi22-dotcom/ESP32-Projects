@@ -1,0 +1,10 @@
+=== manual reset matrix on COM11 ===
+[seq] dtr=True rts=True -> 0 bytes | ''
+[seq] dtr=True rts=False -> 0 bytes | ''
+[seq] dtr=False rts=True -> 0 bytes | ''
+[seq] dtr=False rts=False -> 0 bytes | ''
+=== summary ===
+(True, True, 0)
+(True, False, 0)
+(False, True, 0)
+(False, False, 0)
